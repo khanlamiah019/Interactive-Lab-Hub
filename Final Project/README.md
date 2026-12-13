@@ -120,7 +120,8 @@ https://github.com/user-attachments/assets/c9ee257e-dbfc-483b-8120-8acbd29f3801
 
 ### Physical enclosure
 We considered a classic suitcase enclosure, a modern box, a fortune-telling design, and a holiday house. We wanted the design to be unique while embracing the warmth and charm of the holiday season, so we ultimately chose the holiday house concept. Its cozy, festive appearance makes the booth feel inviting and memorable, while still keeping the technology simple, compact, and easy to use. However, we kept the "fortune ticket" vibe to our photo booths using the API key, generating different fortunes for our users! Think of it like fortunes for the new year. 
-<img width="400" height="471" alt="IMG_4103" src="https://github.com/user-attachments/assets/3dff4bbc-000c-42aa-b15e-52f1dd7f23a6" />
+
+<img width="400" height="471" alt="NBMetadataCache" src="https://github.com/user-attachments/assets/497351ed-08fe-4d4f-87b0-56197f831ee7" />
 
 ### Bluetooth and exhibition debugging
 
