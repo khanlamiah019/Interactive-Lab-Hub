@@ -3,7 +3,7 @@
 *A little memory for the road.*
 
 **By Rawisara Chairat, Lamiah Khan, and Xiaoxi Xu**  
-Cornell Tech,Fall 2026
+Cornell Tech, Fall 2026
 
 A nostalgic, interactive photobooth that turns fleeting moments into printed keepsakes, with a little fortune for the journey ahead.
 
@@ -83,7 +83,8 @@ https://github.com/user-attachments/assets/53993615-cf30-48e2-bba6-0a3032f9bf3c
 
 Firstly, we had to decide on a printer. Thermal printing was chosen for its compact size, inexpensive paper and ink-free operation. Its monochrome limitation became part of the aesthetic. We removed the barcode and QR code, refined stars that extended past the border, retained serif typography, added fortunes and ticket numbers, and shortened the layout to conserve paper. Three landscape photos accommodate groups while retaining the classic photo-strip format.
 
-Testing Thermal Printer:
+**Testing Thermal Printer:**
+
 <img width="400" height="533" alt="IMG_2347" src="https://github.com/user-attachments/assets/6244fdfb-03f7-4d8b-8cc7-bfcfbe7969f8" />
 
 
@@ -101,11 +102,14 @@ Fixed initial timing risked capturing before participants were ready. YuNet face
 
 <img width="600" alt="Separate LCD preview and saved photograph pipelines" src="docs/illustrations/image-pipeline.png" />
 
-LCD Screen Testing: 
+**LCD Screen Testing:**
 The original color images are saved without countdown overlays, and LCD rotation does not affect the saved photos.
+
 <img width="600" height="450" alt="IMG_2394" src="https://github.com/user-attachments/assets/951d649f-dc38-42b2-9f69-bb3cbd112cd4" />
 
-Fully Connected Circuit: 
+&nbsp;
+
+**Fully Connected Circuit:**
 
 <img width="600" height="450" alt="IMG_2393" src="https://github.com/user-attachments/assets/a7d0d74d-3b5f-4009-96ea-f0feb95261ce" />
 
@@ -122,7 +126,6 @@ https://github.com/user-attachments/assets/c9ee257e-dbfc-483b-8120-8acbd29f3801
 We considered a classic suitcase enclosure, a modern box, a fortune-telling design, and a holiday house. We wanted the design to be unique while embracing the warmth and charm of the holiday season, so we ultimately chose the holiday house concept. Its cozy, festive appearance makes the booth feel inviting and memorable, while still keeping the technology simple, compact, and easy to use. However, we kept the "fortune ticket" vibe to our photo booths using the API key, generating different fortunes for our users! Think of it like fortunes for the new year. 
 
 <img width="400" height="471" alt="NBMetadataCache" src="https://github.com/user-attachments/assets/497351ed-08fe-4d4f-87b0-56197f831ee7" />
-
 ### Bluetooth and exhibition debugging
 
 Purrint/Bleak experiments encountered cancellation, D-Bus errors, missing devices and connection timeouts. FunPrint provided a standalone printing command. BLE-only controller configuration helped during development, but dual mode returned after restart and intermittent failures persisted at the showcase.
@@ -363,8 +366,11 @@ rsync -avh --progress \
 Keep participant photographs and credentials out of the public repository. Verify that `.gitignore` excludes session folders, virtual environments, `.env` files, local logs and runtime ticket counters. Use consented demonstration photos only.
 
 ## 5. Testing and Demonstration Video
+Here we have a video demonstrating end to end of our product: 
+https://github.com/user-attachments/assets/8e68808f-8171-45d0-8cc4-e0a117f236e9
 
-**Video:** [Add final testing video link here](#)
+End-to-end:
+https://github.com/user-attachments/assets/49daca3f-d0eb-46d2-942e-da75fc22a503
 
 | Test | Result |
 |---|---|
@@ -379,15 +385,7 @@ The demonstration should show the enclosure, button press, welcome screen, face 
 
 Future improvements: printer readiness checks, reliable reconnection, a manual recovery queue, improved enclosure access, private photo retrieval and automatic startup.
 
-## 6. Demo Video
-Here we have a video demonstrating end to end of our product, demonstrating that it works! 
-
-End-to-end:
-https://github.com/user-attachments/assets/49daca3f-d0eb-46d2-942e-da75fc22a503
-
-Final Team Demo: https://github.com/user-attachments/assets/8e68808f-8171-45d0-8cc4-e0a117f236e9
-
-## 7. Our Users! 
+## 6. Our Users! 
 We had the most amazing time bringing this project to life, but the experience would not have been nearly as special without all the wonderful friends we made along the way. A Photo Booth is meant to bring people together, and seeing everyone enjoy it made all the hard work worthwhile. Hearing things like “This is my favorite project!” and “Can we take another picture?” reminded us exactly why we built it. Photo booths are supposed to bring people closer, and it was amazing to see it through. Here are some of our favorite memories from IDD Demo Day and Maker Day!
 
 <img width="600" height="450" alt="Wendy_Test" src="https://github.com/user-attachments/assets/8a60af8f-7a46-41e8-98ab-264bc193a818" />
@@ -404,7 +402,7 @@ We had the most amazing time bringing this project to life, but the experience w
 https://github.com/user-attachments/assets/059eb3e3-6470-4941-ac22-084c4b23ec38
 
 
-## 8. Final Reflection
+## 7. Final Reflection
 
 The project combined physical computing, software, graphic design, sound and storytelling. Iterating on readiness, typography, sound and physical form taught us that interaction quality depends on small details as much as technical functionality. Real-world Bluetooth and API failures also reinforced the importance of graceful fallbacks. Rather than simply giving participants a photograph, we wanted to give them a little memory for the road. 
 
