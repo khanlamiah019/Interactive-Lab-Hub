@@ -381,7 +381,10 @@ Future improvements: printer readiness checks, reliable reconnection, a manual r
 ## 6. Demo Video
 Here we have a video demonstrating end to end of our product, demonstrating that it works! 
 
-https://github.com/user-attachments/assets/8e68808f-8171-45d0-8cc4-e0a117f236e9
+End-to-end:
+https://github.com/user-attachments/assets/49daca3f-d0eb-46d2-942e-da75fc22a503
+
+Final Team Demo: https://github.com/user-attachments/assets/8e68808f-8171-45d0-8cc4-e0a117f236e9
 
 ## 7. Our Users! 
 We had the most amazing time bringing this project to life, but the experience would not have been nearly as special without all the wonderful friends we made along the way. A Photo Booth is meant to bring people together, and seeing everyone enjoy it made all the hard work worthwhile. Hearing things like “This is my favorite project!” and “Can we take another picture?” reminded us exactly why we built it. Photo booths are supposed to bring people closer, and it was amazing to see it through. Here are some of our favorite memories from IDD Demo Day and Maker Day!
